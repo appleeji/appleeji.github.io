@@ -1,0 +1,39 @@
+cv:
+  sections:
+    Experience:
+    - company: NAVER Cloud
+      position: Tech Lead, LLM Inference
+      start_date: Jan 2023
+      end_date: now
+      summary: "Lead the team that runs NAVER Cloud's production LLM serving and the research behind it."
+      highlights:
+      - "**Production serving**\n\n- Raised serving throughput **4×**, then moved the engine to vLLM.\n- Served **40+** open-source models and **50+** LoRA adapters on shared base models.\n- Cut KV-cache memory **50%** with Attention Drop in vLLM."
+      - "**Speculative decoding**\n\n- Deployed it on an ad LLM service for **2×** throughput.\n- Lead research on making it work across models and services."
+      - "**Agentic workloads**\n\n- Lead research on KV-cache sharing and offloading to cut cost on open-source and closed models."
+      - "**Hardware co-design**\n\n- Co-developed Mach-1, an LLM inference accelerator, with Samsung.\n- Validated CXL memory for moving idle models and KV caches off the GPU."
+    - company: NAVER Corp
+      position: Machine Learning Engineer
+      start_date: Dec 2020
+      end_date: Dec 2022
+      summary: "Brought HyperCLOVA 82B, NAVER's large language model, into production."
+      highlights:
+      - "**HyperCLOVA serving**\n\n- Fixed FasterTransformer with NVIDIA, credited in **v5.0**, and served 82B at cluster scale.\n- Built hot-swap serving for LoRA adapters and prompts, cutting GPU cost **60%+**."
+      - "**Hardware co-design**\n\n- Gave prefill and decode profiles to the DFX accelerator, shaping a design that splits the two stages."
+    Education:
+    - institution: DGIST (Daegu Gyeongbuk Institute of Science and Technology)
+      degree: M.S. in Computer Engineering
+      start_date: '2018'
+      end_date: '2020'
+      highlights:
+      - "Ran inference inside solid-state drives to avoid moving data to the host."
+    - institution: KOREATECH (Korea University of Technology and Education)
+      degree: B.S. in Computer Engineering
+      start_date: '2011'
+      end_date: '2018'
+    Open source:
+    - bullet: "[vLLM](https://github.com/vllm-project/vllm) (2023–2026) — Maintained NAVER Cloud's production vLLM fork, tracking upstream from the 0.x releases through early 2026."
+    - bullet: "[OmniServe](https://github.com/NAVER-Cloud-HyperCLOVA-X/OmniServe) (2025) — Released NAVER Cloud's multimodal inference system for HyperCLOVA X SEED models."
+    - bullet: "[NVIDIA FasterTransformer](https://github.com/NVIDIA/FasterTransformer) v5.0 (2021) — Contributed fixes found while validating HyperCLOVA 82B. NAVER is credited in the v5.0 beta release notes."
+    Talks and writing:
+    - bullet: "**Speculative decoding in a high-throughput service** (Talk, 2026) — vLLM Korea meetup, on running speculative decoding on batched production traffic."
+    - bullet: "**HyperCLOVA serving** (Blog series, 2022) — CLOVA Engineering Blog, [part 1](https://engineering.clova.ai/en/posts/2022/01/hyperclova-part-1), [part 2](https://engineering.clova.ai/en/posts/2022/02/hyperclova-part-2) and [part 3](https://engineering.clova.ai/en/posts/2022/03/hyperclova-part-3)."

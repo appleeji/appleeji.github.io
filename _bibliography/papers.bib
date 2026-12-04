@@ -1,0 +1,153 @@
+% Under-review work is grouped by the year of the December 2026 site snapshot.
+@article{speczip,
+  title = {SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches},
+  author = {Kim*, Minsub and Kil*, Jaeeun and Lee, Sungjae and Ryu, Jiwon and Lee, Jeongtae and Seo, Hanbae and Kim, Hoseung and Shim, Sunghwan and Lee, Jaegwang and Jeong, Hyunjoon and Yoo, Junhee and Woo†, Sunghyeon},
+  journal = {Under review, MLSys 2027},
+  year = {2026},
+  abbr = {Preprint},
+  html = {https://arxiv.org/abs/2611.35534},
+  annotation = {* equal contribution, † corresponding author},
+  selected = {true},
+  preview = {speczip.png},
+  abstract = {Offline drafter training needs the target model's hidden states on disk, which can reach 34–55 TB. SpecZip compresses that cache 16× to 2.2–3.4 TB while drafters keep 99–101% of the uncompressed acceptance length, and trains 1.95–3.25× faster than online training.}
+}
+
+@article{panorama,
+  title = {PANORAMA: Cross-Model KV Sharing via Contextual Recomputation},
+  author = {Kil*, Jaeeun and Kim*, Minsub and Jeong, Hyunjoon and Lee, Jaegwang and Woo†, Sunghyeon},
+  journal = {Under review, ICLR 2027},
+  year = {2026},
+  abbr = {Preprint},
+  pdf = {https://openreview.net/pdf?id=4a3EoxMBfA},
+  annotation = {* equal contribution, † corresponding author},
+  selected = {true},
+  preview = {panorama.png},
+  abstract = {When a request moves between models that share a context, PANORAMA reuses the source model's KV cache instead of re-prefilling: it translates the cache and recomputes only a small set of important positions. In vLLM it cuts Qwen3 8B-to-32B handoff latency 5.84× over native re-prefill at 16K tokens with minimal accuracy loss.}
+}
+
+@article{carryover,
+  title = {Carryover Drafting: Recycling Rejected States for Speculative Decoding},
+  author = {Koo, Jahyun and Woo, Sunghyeon and Kil, Jaeeun and Lee, Jeongtae and Lee, Sungjae and Jung, Kyomin and Kim, Minsub},
+  journal = {Under review, ICLR 2027},
+  year = {2026},
+  abbr = {Preprint},
+  preview = {carryover.png},
+  html = {https://arxiv.org/abs/2609.14717},
+  selected = {true}
+}
+
+@inproceedings{selfjudge,
+  title = {SelfJudge: Faster Speculative Decoding via Self-Supervised Judge Verification},
+  author = {Yoon, Kanghoon and Kim, Minsub and Lee, Sungjae and Lee, Joonhyung and Woo, Sunghyeon and In, Yeonjun and Kwon, Se Jung and Park, Chanyoung and Lee, Dongsoo},
+  booktitle = {ICML},
+  year = {2026},
+  abbr = {ICML},
+  preview = {selfjudge.png},
+  html = {https://proceedings.mlr.press/v306/yoon26d.html}
+}
+
+@inproceedings{icarus,
+  title = {ICaRus: Identical Cache Reuse for Efficient Multi-Model Inference},
+  author = {Woo*, Sunghyeon and Kil*, Jaeeun and Kim, Hoseung and Kim, Minsub and Kim, Joonghoon and Seo, Ahreum and Lee, Sungjae and Jo, Minjung and Ryu, Jiwon and Park, Baeseong and Kwon, Se Jung and Lee, Dongsoo},
+  booktitle = {ICLR},
+  year = {2026},
+  abbr = {ICLR},
+  preview = {icarus.png},
+  html = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/37f6be32f832caf0f7980469fb06165b-Abstract-Conference.html},
+  annotation = {* equal contribution, † corresponding author},
+  selected = {true}
+}
+
+@inproceedings{lutgemm,
+  title = {LUT-GEMM: Quantized Matrix Multiplication Based on LUTs for Efficient Inference in Large-Scale Generative Language Models},
+  author = {Park, Gunho and Park, Baeseong and Kim, Minsub and Lee, Sungjae and Kim, Jeonghoon and Kwon, Beomseok and Kwon, Se Jung and Kim, Byeongwook and Lee, Youngjoo and Lee, Dongsoo},
+  booktitle = {ICLR},
+  year = {2024},
+  abbr = {ICLR},
+  html = {https://arxiv.org/abs/2206.09557},
+  selected = {true},
+  preview = {lutgemm.png},
+  abstract = {A lookup-table GEMM kernel that runs weight-quantized LLMs without dequantizing weights back to floating point first.}
+}
+
+@inproceedings{dfx,
+  title = {DFX: A Low-Latency Multi-FPGA Appliance for Accelerating Transformer-Based Text Generation},
+  author = {Hong, Seongmin and Moon, Seungjae and Kim, Junsoo and Lee, Sungjae and Kim, Minsub and Lee, Dongsoo and Kim, Joo-Young},
+  booktitle = {MICRO},
+  year = {2022},
+  abbr = {MICRO},
+  html = {https://arxiv.org/abs/2209.10797},
+  selected = {true},
+  preview = {dfx.png},
+  abstract = {A multi-FPGA appliance built for the sequential, latency-bound generation phase of GPT-style models, developed with HyperAccel.}
+}
+
+@inproceedings{affine,
+  title = {Affine-Scaled Attention: Towards Flexible and Stable Transformer Attention},
+  author = {Bae, Jeongin and Park, Baeseong and Park, Gunho and Kim, Minsub and Lee, Joonhyung and Yoo, Junhee and Woo, Sunghyeon and Ryu, Jiwon and Kwon, Se Jung and Lee, Dongsoo},
+  booktitle = {ICML},
+  year = {2026},
+  abbr = {ICML},
+  preview = {affine.png},
+  html = {https://proceedings.mlr.press/v306/bae26d.html}
+}
+
+@inproceedings{hyperclova,
+  title = {What Changes Can Large-Scale Language Models Bring? Intensive Study on HyperCLOVA: Billions-Scale Korean Generative Pretrained Transformers},
+  author = {Kim, Boseop and Kim, HyoungSeok and Lee, Sang-Woo and Lee, Sungjae and Kim, Minsub and Ha, Jung-Woo and Park, Woomyoung and Sung, Nako and others},
+  booktitle = {EMNLP},
+  year = {2021},
+  abbr = {EMNLP},
+  preview = {hyperclova.png},
+  doi = {10.18653/v1/2021.emnlp-main.274}
+}
+
+@inproceedings{storage,
+  title = {Reducing Tail Latency of DNN-Based Recommender Systems Using In-Storage Processing},
+  author = {Kim, Minsub and Lee, Sungjin},
+  booktitle = {APSys},
+  year = {2020},
+  abbr = {APSys},
+  preview = {storage.png},
+  doi = {10.1145/3409963.3410501}
+}
+
+@article{analytics,
+  title = {Towards Scalable Analytics with Inference-Enabled Solid-State Drives},
+  author = {Kim, Minsub and Kung, Jaeha and Lee, Sungjin},
+  journal = {IEEE CAL},
+  year = {2019},
+  abbr = {IEEE CAL},
+  doi = {10.1109/LCA.2019.2930590}
+}
+
+@article{invisiblelora,
+  title = {InvisibleLoRA: Fast Multi-LoRA Serving Without Per-Token LoRA Decoding},
+  author = {Lee, Jaegwang and Kil, Jaeeun and Kim, Hoseung and Yoo, Junhee and Kim, Minsub and Woo†, Sunghyeon},
+  journal = {Submitted},
+  year = {2026},
+  abbr = {Preprint},
+  preview = {invisiblelora.png},
+  pdf = {https://openreview.net/pdf?id=eLUJLZDg84},
+  annotation = {* equal contribution, † corresponding author}
+}
+
+@article{tessa,
+  title = {TESSA: Rethinking LoRA for Efficient Multi-Adapter Serving},
+  author = {Shim, Sunghwan and Lee, Sungjae and Seo, Hanbae and Lee, Jeongtae and Kim, Minsub and Woo†, Sunghyeon},
+  journal = {Submitted},
+  year = {2026},
+  abbr = {Preprint},
+  preview = {tessa.png},
+  pdf = {https://openreview.net/pdf?id=NM7KnMSNsn},
+  annotation = {* equal contribution, † corresponding author}
+}
+
+@article{pondera,
+  title = {Pondera: Fair and Efficient Scheduling for Heterogeneous Agentic Workloads},
+  author = {Jeong, Hyunjoon and Lee, Jeongtae and Kim, Minsub and Seo, Hanbae and Kim, Hoseung and Kil, Jaeeun and Lee, Jaegwang and Ryu, Jiwon and Yoo, Junhee and Shim, Sunghwan and Lee, Sungjae and Woo†, Sunghyeon},
+  journal = {Submitted},
+  year = {2026},
+  abbr = {Preprint},
+  annotation = {* equal contribution, † corresponding author}
+}
